@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "adobe",
+      "name": "Adobe 创意工具",
+      "version": 1,
+      "sha256": "582067bf8fc6f91446045473db5fc112dab0ab01fa5bb46b59190ff6464cac3a"
+    },
+    {
+      "id": "office",
+      "name": "Microsoft Office",
+      "version": 1,
+      "sha256": "2ad6adb9bb370b5d73e74a0b36d46cef3f4a4ee19ca64a83f5fc6bd9fbdded91"
+    }
+  ]
+}
